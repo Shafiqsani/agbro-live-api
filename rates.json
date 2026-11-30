@@ -8,8 +8,8 @@
             "price": "410",
             "trend": "up",
             "change": "+5",
-            "open_rate": "425",
-            "close_rate": "410",
+            "open_rate": "415",
+            "close_rate": "400",
             "doc_rate": "160.5"
         },
         {
@@ -17,8 +17,8 @@
             "price": "400",
             "trend": "up",
             "change": "+10",
-            "open_rate": "380",
-            "close_rate": "390",
+            "open_rate": "390",
+            "close_rate": "380",
             "doc_rate": "160.5"
         },
         {
