@@ -8,7 +8,7 @@
             "price": "410",
             "trend": "stable",
             "change": "",
-            "open_rate": "415",
+            "open_rate": "425",
             "close_rate": "400",
             "doc_rate": "160.5"
         },
@@ -17,8 +17,8 @@
             "price": "400",
             "trend": "stable",
             "change": "",
-            "open_rate": "390",
-            "close_rate": "380",
+            "open_rate": "395",
+            "close_rate": "385",
             "doc_rate": "160.5"
         },
         {
@@ -26,8 +26,8 @@
             "price": "400",
             "trend": "down",
             "change": "-3",
-            "open_rate": "395",
-            "close_rate": "385",
+            "open_rate": "390",
+            "close_rate": "375",
             "doc_rate": "160.5"
         },
         {
