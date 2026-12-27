@@ -1,13 +1,13 @@
 {
     "status": "success",
-    "last_updated": "2026-12-27 10:00:50",
+    "last_updated": "2026-12-28 01:00:50",
     "source": "agbro.com",
     "data": [
         {
             "city": "Rawalpindi",
             "price": "350",
-            "trend": "up",
-            "change": "15",
+            "trend": "stable",
+            "change": "",
             "open_rate": "365",
             "close_rate": "340",
             "doc_rate": "145.5"
@@ -15,17 +15,17 @@
         {
             "city": "Lahore",
             "price": "350",
-            "trend": "up",
-            "change": "10",
+            "trend": "stable",
+            "change": "",
             "open_rate": "345",
             "close_rate": "340",
             "doc_rate": "145.5"
         },
         {
             "city": "Faisalabad",
-            "price": "345",
+            "price": "348",
             "trend": "up",
-            "change": "10",
+            "change": "3",
             "open_rate": "340",
             "close_rate": "335",
             "doc_rate": "145.5"
@@ -33,17 +33,17 @@
         {
             "city": "Karachi",
             "price": "376",
-            "trend": "down",
-            "change": "-24",
+            "trend": "stable",
+            "change": "",
             "open_rate": "_",
             "close_rate": "_",
             "doc_rate": "145.5"
         },
         {
             "city": "Multan",
-            "price": "335",
+            "price": "325",
             "trend": "down",
-            "change": "-5",
+            "change": "-10",
             "open_rate": "_",
             "close_rate": "_",
             "doc_rate": "145.5"
